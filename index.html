@@ -15,42 +15,93 @@
 <header>
   <h1>JUCE forum feature requests</h1>
   <p id="lede">609 topics from the forum's Feature Requests category, collected on 30 December 2026.</p>
-  <p class="links"><a href="juce-feature-requests.csv" download>Download the CSV</a> <a href="https://github.com/godofecht/juce-feature-requests">View the repository</a></p>
+  <p class="links"><a href="juce-feature-requests.csv" download>Download the requests</a> <a href="support.csv" download>Download the matches</a> <a href="https://github.com/godofecht/juce-feature-requests">View the repository</a></p>
 </header>
 
-<section aria-labelledby="years-h">
-  <h2 id="years-h">Requests by year</h2>
-  <p class="key"><span><i class="sq yes"></i>Staff replied</span><span><i class="sq"></i>No staff reply found</span></p>
-  <div id="years"></div>
-  <p class="note">One square is one request. Select a year to filter the list.</p>
+<section aria-labelledby="who-h">
+  <h2 id="who-h">Who provides them now</h2>
+  <p>We searched the source of current JUCE, and of projects by four developers, to see which requests they cover. Each match links to the line of code, except matches in schmoothie, whose source is private.</p>
+  <div class="scroll"><table id="makers">
+    <thead><tr><th scope="col">Checked</th><th scope="col">In full</th><th scope="col">In part</th><th scope="col">Total</th></tr></thead>
+    <tbody>
+      <tr data-maker="JUCE today"><th scope="row">JUCE 9.0.7 <small><a href="https://github.com/juce-framework/JUCE">The framework itself</a>, including what it had before the request was posted</small></th><td></td><td></td><td></td></tr>
+      <tr data-maker="kunitoki"><th scope="row">kunitoki <small><a href="https://github.com/kunitoki/yup">YUP</a>, <a href="https://github.com/kunitoki/popsicle">popsicle</a>, <a href="https://github.com/kunitoki/straw">straw</a>, <a href="https://github.com/kunitoki/jottie">jottie</a>, <a href="https://github.com/kunitoki/LuaBridge3">LuaBridge3</a> and <a href="https://github.com/kunitoki/juced">juced</a></small></th><td></td><td></td><td></td></tr>
+      <tr data-maker="godofecht"><th scope="row">godofecht <small>schmoothie, a private JUCE fork, with <a href="https://github.com/godofecht/danzig">danzig</a>, <a href="https://github.com/godofecht/zaza">zaza</a>, <a href="https://github.com/godofecht/JuceWebViewExample">JuceWebViewExample</a> and <a href="https://github.com/godofecht/faust-orbit-ui-juce-native">faust-orbit-ui-juce-native</a></small></th><td></td><td></td><td></td></tr>
+      <tr data-maker="sletz"><th scope="row">sletz <small><a href="https://github.com/grame-cncm/faust">Faust</a> and the <a href="https://github.com/grame-cncm/faustlibraries">Faust libraries</a>, as their lead developer, and <a href="https://github.com/sletz/faust-ceezy">faust-ceezy</a></small></th><td></td><td></td><td></td></tr>
+      <tr data-maker="Sousastep"><th scope="row">Sousastep <small><a href="https://github.com/Sousastep/TubaRig">TubaRig</a>, a plugin built on YUP</small></th><td></td><td></td><td></td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">One request can appear in several rows. YUP, Faust and danzig are separate frameworks: they cover the request for people who build with them, and JUCE code would need porting. Features that YUP or schmoothie took over from JUCE are left out of these totals. godofecht publishes this page.</p>
 </section>
 
 <section aria-labelledby="list-h">
-  <h2 id="list-h">Find a request</h2>
+  <h2 id="list-h">Explore the requests</h2>
   <form id="filters">
     <label class="wide">Search<input type="search" id="q" autocomplete="off"></label>
-    <label>Verdict<select id="verdict"><option value="">Any</option></select></label>
-    <label>Outcome<select id="outcome"><option value="">Any</option></select></label>
-    <label>Area<select id="area"><option value="">Any</option></select></label>
-    <label>Sort by<select id="sort">
-      <option value="votes">Most votes</option><option value="score">Highest score</option>
-      <option value="new">Newest</option><option value="old">Oldest</option>
-      <option value="views">Most views</option><option value="replies">Most replies</option></select></label>
+    <label>Verdict<select id="verdict"></select></label>
+    <label>Outcome<select id="outcome"></select></label>
+    <label>Area<select id="area"></select></label>
+    <label>Provided by<select id="maker"></select></label>
+    <label>Staff reply<select id="staff"></select></label>
+    <label>Year<select id="year"></select></label>
+    <label>Group the chart by<select id="group"><option value="year">Year</option><option value="area">Area</option><option value="verdict">Verdict</option><option value="outcome">Outcome</option><option value="maker">Provided by</option></select></label>
+    <label>Colour the chart by<select id="colour"><option value="staff">Staff reply</option><option value="provided">Provided by a project</option><option value="sense">Makes sense</option></select></label>
   </form>
   <div class="status"><p id="count" role="status">Loading the requests.</p><button type="button" id="clear" hidden>Clear filters</button></div>
+  <div class="charthead"><h3 id="chart-h">Requests by year</h3><button type="button" id="back" hidden>Show all years</button></div>
+  <p class="key"><span><i class="sq yes"></i><b id="key-yes">Staff replied</b></span><span><i class="sq"></i><b id="key-no">No staff reply found</b></span><span id="key-out" hidden><i class="sq out"></i><b>Removed by your filters</b></span></p>
+  <label class="check" id="ghost-row" hidden><input type="checkbox" id="ghosts" checked>Show the requests my filters removed</label>
+  <div id="chart"></div>
+  <p class="note">One square is one request. Select a bar to filter by it. Select a year to see its months.</p>
+  <label class="sort">Sort the list by<select id="sort">
+    <option value="votes">Most votes</option><option value="score">Highest score</option>
+    <option value="new">Newest</option><option value="old">Oldest</option>
+    <option value="views">Most views</option><option value="replies">Most replies</option></select></label>
   <div id="list"></div>
-  <noscript><p>The list needs JavaScript. The CSV has the same data.</p></noscript>
+  <noscript><p>The list needs JavaScript. The CSV files have the same data.</p></noscript>
 </section>
 
 <section class="about" aria-labelledby="about-h">
-  <h2 id="about-h">About the data</h2>
-  <p>AI models wrote the verdicts, scores, outcomes and summaries. They can be wrong. Read the linked topic before relying on one.</p>
+  <h2 id="about-h">What may be wrong</h2>
+  <ul>
+    <li>AI models wrote the verdicts, scores, outcomes, summaries and matches. Scripts checked that each cited line exists. An AI model reviewed the matches. No person has checked every row.</li>
+    <li>Matches come from reading source code. Nothing was built or run, so a feature may exist and still have bugs.</li>
+    <li>"None found" means a search found nothing. YUP, JUCE and schmoothie were searched for every request. The smaller projects were searched only where they seemed likely to apply, so their totals may be low.</li>
+    <li>The line between in full and in part is a judgement. Close calls were marked in part.</li>
+    <li>schmoothie matches cannot be checked by readers, because its source is private. Much of it has been tested on macOS only. Weigh that row accordingly.</li>
+    <li>Telling new work from code inherited from JUCE was partly automatic. Some YUP matches may still have begun in JUCE.</li>
+    <li>Staff replies are counted from a list of known staff accounts, so they may be undercounted.</li>
+    <li>The projects were read on 1 January 2027 at fixed commits. They will have changed since.</li>
+  </ul>
+  <p>Sousastep's total is zero because TubaRig is a plugin and offers no framework features. <a href="https://github.com/Sousastep/TubaRig/blob/c064865963097455470be9dcb91f34fe9b32b225/YUP_UPSTREAM.md">TubaRig's upstream log</a> lists 17 YUP problems as fixed upstream after they were found there.</p>
+  <h2>About the data</h2>
   <p>A verdict judges the request as an engineering idea for a C++ audio framework. It says nothing about the person who posted it. Weak case means the models found a technical problem, a high cost to existing users, a poor fit with the framework, or an existing way to do it.</p>
-  <p>Votes are likes on the first post, which is how the category counts them. Some former staff carry no staff flag on the forum today, so staff replies may be undercounted.</p>
+  <p>Votes are likes on the first post, which is how the category counts them.</p>
   <p>This is an independent dataset. It has no connection to the JUCE team or Raw Material Software Limited. Topic titles belong to their authors.</p>
+  <p>The data and text are licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Credit "godofecht, JUCE forum feature requests" with a link. The page code is under the <a href="https://github.com/godofecht/juce-feature-requests/blob/main/LICENSE-CODE">MIT licence</a>.</p>
+  <h3>Sources</h3>
+  <ul class="sources">
+    <li><a href="https://forum.juce.com/c/feature-requests/29">JUCE forum, Feature Requests category</a>, read on 30 December 2026</li>
+    <li><a href="https://github.com/juce-framework/JUCE/tree/2c30378c68f3a28774cb91b27bd2321992767d96">juce-framework/JUCE</a> at 2c30378c68</li>
+    <li><a href="https://github.com/kunitoki/yup/tree/9397caf2e231b005dd5a1fa79bd426a089fd0f03">kunitoki/yup</a> at 9397caf2e2</li>
+    <li><a href="https://github.com/kunitoki/popsicle/tree/4e06cfb3667dfa492234809f046f34540a616070">kunitoki/popsicle</a> at 4e06cfb366</li>
+    <li><a href="https://github.com/kunitoki/straw/tree/6c7d22fe3349379b359094a59a7d2452aceb5278">kunitoki/straw</a> at 6c7d22fe33</li>
+    <li><a href="https://github.com/kunitoki/jottie/tree/63a918025ac33b5d41518efc14674e91f968b297">kunitoki/jottie</a> at 63a918025a</li>
+    <li><a href="https://github.com/kunitoki/LuaBridge3/tree/9825b29a6400fa6bc4b5f02b7628a74a6c01ec90">kunitoki/LuaBridge3</a> at 9825b29a64</li>
+    <li><a href="https://github.com/kunitoki/juced/tree/dc53fe1d7fa49f5f7df399a9fd1e6c58c6300441">kunitoki/juced</a> at dc53fe1d7f</li>
+    <li><a href="https://github.com/godofecht/danzig/tree/21ae9ab87c135e562c58512e17f2c5d80ea94d77">godofecht/danzig</a> at 21ae9ab87c</li>
+    <li><a href="https://github.com/godofecht/zaza/tree/f47253e518f2b8988e8ae5dd15ab48dc2ad1a183">godofecht/zaza</a> at f47253e518</li>
+    <li><a href="https://github.com/godofecht/JuceWebViewExample/tree/d32b6961a009f6be2492ef5607ab695eb269d43a">godofecht/JuceWebViewExample</a> at d32b6961a0</li>
+    <li><a href="https://github.com/godofecht/faust-orbit-ui-juce-native/tree/3b0af330a2bc6ba122d1d35dfa525cfb36100b37">godofecht/faust-orbit-ui-juce-native</a> at 3b0af330a2</li>
+    <li><a href="https://github.com/grame-cncm/faust/tree/4f5cb33d0bd9f81715d533728ab65e819c176ce8">grame-cncm/faust</a> at 4f5cb33d0b</li>
+    <li><a href="https://github.com/grame-cncm/faustlibraries/tree/7cdb1599adacd81539328a157fcd42a1a6fcb6c3">grame-cncm/faustlibraries</a> at 7cdb1599ad</li>
+    <li><a href="https://github.com/sletz/faust-ceezy/tree/a7d434f5b28a355f6a8ce98cf0f9b3864233cea3">sletz/faust-ceezy</a> at a7d434f5b2</li>
+    <li><a href="https://github.com/Sousastep/TubaRig/tree/c064865963097455470be9dcb91f34fe9b32b225">Sousastep/TubaRig</a> at c064865963</li>
+    <li><a href="https://quilio.dev/schmoothie/">schmoothie</a>, private source, at c0f69a661a</li>
+  </ul>
   <p><a href="https://github.com/godofecht/juce-feature-requests/issues">Open an issue</a> with the topic link to correct a row or ask for its removal.</p>
 </section>
 </main>
-<script src="app.js"></script>
+<script type="module" src="js/app.js"></script>
 </body>
 </html>

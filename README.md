@@ -27,6 +27,36 @@ Browse it at https://godofecht.github.io/juce-feature-requests/
 | Collected | Collection date |
 | Verdict and summary by | Who wrote the judgement and summary columns |
 
+The last five columns, JUCE today, kunitoki, godofecht, sletz and Sousastep, say whether that developer's projects provide the request: Full, Partial or empty.
+
+`support.csv` has one row per match.
+
+| Column | Meaning |
+|---|---|
+| Link | The forum topic |
+| Maker, Project | Who and what provides it |
+| Level | Full or Partial |
+| Origin | Own work, or Inherited from JUCE. Inherited matches are left out of the totals. |
+| Note | What it provides, and what is missing when partial |
+| Evidence | Public source or Private source |
+| Citation | The line of code at a fixed commit. For private source, the project page. |
+
+## Who provides them now
+
+| Checked | In full | In part | Total |
+|---|---|---|---|
+| JUCE 9.0.7 | 78 | 51 | 129 |
+| kunitoki (YUP, popsicle, straw, jottie, LuaBridge3, juced) | 90 | 33 | 123 |
+| godofecht (schmoothie, danzig, zaza, JuceWebViewExample, faust-orbit-ui-juce-native) | 19 | 18 | 37 |
+| sletz (Faust, Faust libraries, faust-ceezy) | 2 | 3 | 5 |
+| Sousastep (TubaRig) | 0 | 0 | 0 |
+
+One request can appear in several rows. The four developers together cover 152 requests, and 117 of those had no match in JUCE 9.0.7. For 363 requests we found nothing in any project.
+
+YUP, Faust and danzig are separate frameworks. They cover a request for people who build with them, and JUCE code would need porting. schmoothie is a private JUCE fork by the publisher of this dataset.
+
+The page lists the commits and [what may be wrong](https://godofecht.github.io/juce-feature-requests/#about-h). In short: AI models made the matches from reading source, nothing was built or run, no person has checked every row, and readers cannot check the schmoothie matches.
+
 ## How to read it
 
 AI models wrote the Verdict, Score, Why, How the thread went, Outcome, Area and What was asked columns. They can be wrong. Read the linked topic before relying on a row.
@@ -38,6 +68,10 @@ Staff replies are counted from forum accounts identified as JUCE staff. Some for
 ## Sources and rights
 
 Topic titles belong to their authors. Full posts and usernames are left out. Each row links to the original topic.
+
+## Licence
+
+The data and text are under [CC BY 4.0](LICENSE). Credit "godofecht, JUCE forum feature requests" with a link to this repository. The page code (`index.html`, `style.css` and `js/`) is under the [MIT licence](LICENSE-CODE). Neither licence covers the topic titles.
 
 ## Corrections
 
