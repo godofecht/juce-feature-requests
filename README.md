@@ -27,7 +27,7 @@ Browse it at https://godofecht.github.io/juce-feature-requests/
 | Collected | Collection date |
 | Verdict and summary by | Who wrote the judgement and summary columns |
 
-The last five columns, JUCE today, kunitoki, godofecht, sletz and Sousastep, say whether that developer's projects provide the request: Full, Partial or empty.
+The last four columns, JUCE today, kunitoki, godofecht and sletz, say whether that developer's projects provide the request: Full, Partial or empty.
 
 `support.csv` has one row per match.
 
@@ -49,13 +49,16 @@ The last five columns, JUCE today, kunitoki, godofecht, sletz and Sousastep, say
 | kunitoki (YUP, popsicle, straw, jottie, LuaBridge3, juced) | 90 | 33 | 123 |
 | godofecht (schmoothie, danzig, zaza, JuceWebViewExample, faust-orbit-ui-juce-native) | 19 | 18 | 37 |
 | sletz (Faust, Faust libraries, faust-ceezy) | 2 | 3 | 5 |
-| Sousastep (TubaRig) | 0 | 0 | 0 |
 
-One request can appear in several rows. The four developers together cover 152 requests, and 117 of those had no match in JUCE 9.0.7. For 363 requests we found nothing in any project.
+One request can appear in several rows. The three developers together cover 152 requests, and 117 of those had no match in JUCE 9.0.7. For 363 requests we found nothing in any project.
 
 YUP, Faust and danzig are separate frameworks. They cover a request for people who build with them, and JUCE code would need porting. schmoothie is a private JUCE fork by the publisher of this dataset.
 
 The page lists the commits and [what may be wrong](https://godofecht.github.io/juce-feature-requests/#about-h). In short: AI models made the matches from reading source, nothing was built or run, no person has checked every row, and readers cannot check the schmoothie matches.
+
+## Who is pushing for features
+
+`developers.csv` lists people outside the JUCE team who opened nine or more requests, or whose requests drew 50 or more votes. It holds counts only: requests opened, votes on them, how many had a staff reply, how many are in JUCE 9.0.7, how many are available now in JUCE or a project above, and how many other requests they joined. Each row links to the forum.
 
 ## How to read it
 
@@ -67,7 +70,7 @@ Staff replies are counted from forum accounts identified as JUCE staff. Some for
 
 ## Sources and rights
 
-Topic titles belong to their authors. Full posts and usernames are left out. Each row links to the original topic.
+Topic titles belong to their authors. Full posts are left out. Usernames appear only in `developers.csv`. Each row links to the original topic.
 
 ## Licence
 
@@ -75,4 +78,4 @@ The data and text are under [CC BY 4.0](LICENSE). Credit "godofecht, JUCE forum 
 
 ## Corrections
 
-Open an issue with the topic link to correct a row or ask for its removal.
+Open an issue with the topic link to correct a row, or to ask for a row or your name to be removed.

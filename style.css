@@ -85,3 +85,7 @@ dt{color:var(--soft)}dd{margin:0}
 .about h3{margin:1.5rem 0 .5rem}
 .about .sources li{margin:0}
 .sources a,small a{display:inline-block;padding:.1rem 0}
+#devs th,#devs td{padding-top:.45rem;padding-bottom:.45rem}
+#devs td:last-child{font-weight:400}
+#devs a{display:inline-block;padding:.1rem 0}
+@media (max-width:42rem){#devs{font-size:.9rem}#devs thead th{font-size:.8rem}#devs th,#devs td{padding-left:.4rem}#devs th:first-child{padding-left:0}#devs thead th{white-space:normal;vertical-align:bottom}}

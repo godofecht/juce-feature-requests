@@ -1,5 +1,5 @@
-import { load, MAKERS } from "./data.js";
-import { $, el, num, plural } from "./dom.js";
+import { load, MAKERS, parseCsv, text } from "./data.js";
+import { $, el, num, plural, link } from "./dom.js";
 import { DIMS, state, matching, groups, active, nameOf } from "./filters.js";
 import { drawChart } from "./chart.js";
 import { drawList } from "./list.js";
@@ -66,10 +66,25 @@ function drawMakers() {
   }
 }
 
-function start(loaded) {
+function drawDevelopers(devs) {
+  const sum = k => devs.reduce((n, d) => n + Number(d[k]), 0);
+  const votes = rows.reduce((n, r) => n + Number(r.Votes), 0);
+  $("push-lede").textContent = `${devs.length} developers opened ${sum("Requests opened")} of the ${rows.length} requests. `
+    + `Those requests hold ${num(sum("Votes on them"))} of the ${num(votes)} votes.`;
+  $("devs").tBodies[0].replaceChildren(...devs.map(d => {
+    const tr = el("tr"), th = el("th");
+    th.scope = "row";
+    th.append(link(d.Source, d.Developer));
+    tr.append(th, ...["Requests opened", "Votes on them", "Staff replied", "Available now"].map(k => el("td", "", d[k])));
+    return tr;
+  }));
+}
+
+function start([loaded, devs]) {
   rows = loaded;
   readUrl();
   drawMakers();
+  drawDevelopers(parseCsv(devs));
   render();
   $("filters").addEventListener("submit", e => e.preventDefault());
   $("q").addEventListener("input", () => { state.q = $("q").value; render(); });
@@ -83,7 +98,7 @@ function start(loaded) {
   matchMedia("(max-width: 671px)").addEventListener("change", render);
 }
 
-load().then(start).catch(e => {
+Promise.all([load(), text("developers.csv")]).then(start).catch(e => {
   console.error(e);
   $("count").textContent = "The requests did not load. Reload the page, or download the CSV above.";
 });

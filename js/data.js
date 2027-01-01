@@ -22,9 +22,9 @@ export function parseCsv(text) {
 export const NONE = "None found";
 
 // Who the page counts, in display order.
-export const MAKERS = ["JUCE today", "kunitoki", "godofecht", "sletz", "Sousastep"];
+export const MAKERS = ["JUCE today", "kunitoki", "godofecht", "sletz"];
 
-async function text(url) {
+export async function text(url) {
   const r = await fetch(url);
   if (!r.ok) throw new Error(`${url}: HTTP ${r.status}`);
   return r.text();
