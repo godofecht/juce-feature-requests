@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JUCE forum feature requests</title>
+<meta name="description" content="609 feature requests from the JUCE forum, searchable, with the outcome of each thread. Independent dataset, collected 30 December 2026.">
+<meta property="og:title" content="JUCE forum feature requests">
+<meta property="og:description" content="609 feature requests from the JUCE forum, searchable, with the outcome of each thread.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%231b57b8' d='M1 9h6v6H1zM9 9h6v6H9zM1 1h6v6H1z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header>
+  <h1>JUCE forum feature requests</h1>
+  <p id="lede">609 topics from the forum's Feature Requests category, collected on 30 December 2026.</p>
+  <p class="links"><a href="juce-feature-requests.csv" download>Download the CSV</a> <a href="https://github.com/godofecht/juce-feature-requests">View the repository</a></p>
+</header>
+
+<section aria-labelledby="years-h">
+  <h2 id="years-h">Requests by year</h2>
+  <p class="key"><span><i class="sq yes"></i>Staff replied</span><span><i class="sq"></i>No staff reply found</span></p>
+  <div id="years"></div>
+  <p class="note">One square is one request. Select a year to filter the list.</p>
+</section>
+
+<section aria-labelledby="list-h">
+  <h2 id="list-h">Find a request</h2>
+  <form id="filters">
+    <label class="wide">Search<input type="search" id="q" autocomplete="off"></label>
+    <label>Verdict<select id="verdict"><option value="">Any</option></select></label>
+    <label>Outcome<select id="outcome"><option value="">Any</option></select></label>
+    <label>Area<select id="area"><option value="">Any</option></select></label>
+    <label>Sort by<select id="sort">
+      <option value="votes">Most votes</option><option value="score">Highest score</option>
+      <option value="new">Newest</option><option value="old">Oldest</option>
+      <option value="views">Most views</option><option value="replies">Most replies</option></select></label>
+  </form>
+  <div class="status"><p id="count" role="status">Loading the requests.</p><button type="button" id="clear" hidden>Clear filters</button></div>
+  <div id="list"></div>
+  <noscript><p>The list needs JavaScript. The CSV has the same data.</p></noscript>
+</section>
+
+<section class="about" aria-labelledby="about-h">
+  <h2 id="about-h">About the data</h2>
+  <p>AI models wrote the verdicts, scores, outcomes and summaries. They can be wrong. Read the linked topic before relying on one.</p>
+  <p>A verdict judges the request as an engineering idea for a C++ audio framework. It says nothing about the person who posted it. Weak case means the models found a technical problem, a high cost to existing users, a poor fit with the framework, or an existing way to do it.</p>
+  <p>Votes are likes on the first post, which is how the category counts them. Some former staff carry no staff flag on the forum today, so staff replies may be undercounted.</p>
+  <p>This is an independent dataset. It has no connection to the JUCE team or Raw Material Software Limited. Topic titles belong to their authors.</p>
+  <p><a href="https://github.com/godofecht/juce-feature-requests/issues">Open an issue</a> with the topic link to correct a row or ask for its removal.</p>
+</section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
