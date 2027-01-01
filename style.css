@@ -85,7 +85,23 @@ dt{color:var(--soft)}dd{margin:0}
 .about h3{margin:1.5rem 0 .5rem}
 .about .sources li{margin:0}
 .sources a,small a{display:inline-block;padding:.1rem 0}
+.pick{border:0;background:none;padding:.1rem 0;font:inherit;font-weight:600;color:var(--blue);text-decoration:underline;text-underline-offset:.2em;cursor:pointer;text-align:left}
+#makers small{max-width:62ch;overflow-wrap:anywhere}
+#makers a,#devs a,.pick{min-width:1.6rem}
+ul.note{padding-left:1.1rem;max-width:72ch}
 #devs th,#devs td{padding-top:.45rem;padding-bottom:.45rem}
 #devs td:last-child{font-weight:400}
+#devs thead th{white-space:normal;vertical-align:bottom}
 #devs a{display:inline-block;padding:.1rem 0}
-@media (max-width:42rem){#devs{font-size:.9rem}#devs thead th{font-size:.8rem}#devs th,#devs td{padding-left:.4rem}#devs th:first-child{padding-left:0}#devs thead th{white-space:normal;vertical-align:bottom}}
+@media (max-width:42rem){
+ #devs,#devs tbody{display:block}
+ #devs thead{display:none}
+ #makers th,#makers td{padding-left:.5rem}
+ #makers th:first-child{padding-left:0}
+ #devs tr{display:grid;grid-template-columns:1fr 1fr;gap:.15rem 1.5rem;padding:.9rem 0;border-bottom:1px solid var(--line)}
+ #devs th,#devs td{display:block;border:0;padding:0}
+ #devs th{grid-column:1/-1;margin-bottom:.2rem}
+ #devs td{display:flex;justify-content:space-between;gap:.5rem;font-size:.92rem}
+ #devs td::before{content:attr(data-label);color:var(--soft);text-align:left}
+ #devs td.none{display:none}
+}

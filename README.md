@@ -27,7 +27,7 @@ Browse it at https://godofecht.github.io/juce-feature-requests/
 | Collected | Collection date |
 | Verdict and summary by | Who wrote the judgement and summary columns |
 
-The last four columns, JUCE today, kunitoki, godofecht and sletz, say whether that developer's projects provide the request: Full, Partial or empty.
+The JUCE today, kunitoki, godofecht and sletz columns say whether that developer's projects provide the request: Full, Partial or empty. Other developers lists everyone else whose public projects do.
 
 `support.csv` has one row per match.
 
@@ -41,24 +41,57 @@ The last four columns, JUCE today, kunitoki, godofecht and sletz, say whether th
 | Evidence | Public source or Private source |
 | Citation | The line of code at a fixed commit. For private source, the project page. |
 
+`projects.csv` has one row per project checked: maker, repository, the commit we read, and how many requests it covers.
+
+`developers.csv` has one row per person: requests opened, votes on them, staff replies, pull requests sent to JUCE and what became of them, and how many requests their own projects cover. It holds counts only.
+
 ## Who provides them now
 
-| Checked | In full | In part | Total |
-|---|---|---|---|
-| JUCE 9.0.7 | 78 | 51 | 129 |
-| kunitoki (YUP, popsicle, straw, jottie, LuaBridge3, juced) | 90 | 33 | 123 |
-| godofecht (schmoothie, danzig, zaza, JuceWebViewExample, faust-orbit-ui-juce-native) | 19 | 18 | 37 |
-| sletz (Faust, Faust libraries, faust-ceezy) | 2 | 3 | 5 |
+<!-- totals -->
+| Checked | Projects | In full | In part | Total |
+|---|---|---|---|---|
+| JUCE today | JUCE | 78 | 51 | 129 |
+| kunitoki | YUP, straw | 90 | 33 | 123 |
+| eyalamir | eacp, MakeASound, juce-eacp, JUCECmakeRepoPrototype, ScopedMemoryAllocations | 24 | 19 | 43 |
+| RolandMR | Gin, reFX JUCE fork | 17 | 22 | 39 |
+| godofecht | schmoothie (JUCE fork), danzig | 19 | 18 | 37 |
+| Tracktion | tracktion_engine, choc, pluginval, rtcheck | 10 | 13 | 23 |
+| ImJimmi | JIVE, JUMP, create-juce-app, JuceTidy | 6 | 16 | 22 |
+| daniel | foleys_gui_magic, foleys_video_engine, ffGuiAttachments, ffEncryption | 1 | 15 | 16 |
+| Chowdhury DSP | chowdsp_utils | 5 | 11 | 16 |
+| jrlanglois | squarepine_core, squarepine_images, squarepine_javascript | 4 | 11 | 15 |
+| sudara | melatonin_blur, melatonin_perfetto, melatonin_hsluv, melatonin_parameters, cmake-includes | 1 | 7 | 8 |
+| PluginPenguin | Resvg4JUCE, PluginBase, OpenGLRealtimeVisualization4JUCE, RealtimeSafetyCheckHelpers | 0 | 8 | 8 |
+| bgporter | friz (animator), cello | 0 | 8 | 8 |
+| yairadix | Sound Radix JUCE fork, juce-webgpu | 3 | 3 | 6 |
+| sletz | Faust, Faust libraries | 2 | 3 | 5 |
+| McMartin | FRUT | 0 | 3 | 3 |
+| free-audio | clap-juce-extensions | 0 | 2 | 2 |
+| Lobith Audio | JUCE_SoundTouch | 0 | 1 | 1 |
+| Mrugalla | GIFLoad, JIF | 0 | 1 | 1 |
+| matkatmusic | MatkatUtilities | 0 | 1 | 1 |
+| chkn | ckjucetools | 0 | 1 | 1 |
+| parawave | vulkan-cpp-library | 0 | 1 | 1 |
+| ttg | JUX | 0 | 1 | 1 |
 
-One request can appear in several rows. The three developers together cover 152 requests, and 117 of those had no match in JUCE 9.0.7. For 363 requests we found nothing in any project.
+Developers outside the JUCE team cover 234 requests between them, and 183 of those had no match in JUCE 9.0.7. For 297 requests we found nothing.
 
-YUP, Faust and danzig are separate frameworks. They cover a request for people who build with them, and JUCE code would need porting. schmoothie is a private JUCE fork by the publisher of this dataset.
+Also checked, with no match: MarcelH, benvining.
+<!-- /totals -->
 
-The page lists the commits and [what may be wrong](https://godofecht.github.io/juce-feature-requests/#about-h). In short: AI models made the matches from reading source, nothing was built or run, no person has checked every row, and readers cannot check the schmoothie matches.
+One request can appear in several rows. YUP, Faust, danzig, eacp and MakeASound are separate frameworks. They cover a request for people who build with them, and JUCE code would need porting. schmoothie is a private JUCE fork by the publisher of this dataset. Several totals rest on a company's public JUCE fork, which has more than one contributor.
+
+The page lists [what may be wrong](https://godofecht.github.io/juce-feature-requests/#about-h). In short: AI models made the matches from reading source, nothing was built or run, no person has checked every row, and readers cannot check the schmoothie matches.
 
 ## Who is pushing for features
 
-`developers.csv` lists people outside the JUCE team who opened nine or more requests, or whose requests drew 50 or more votes. It holds counts only: requests opened, votes on them, how many had a staff reply, how many are in JUCE 9.0.7, how many are available now in JUCE or a project above, and how many other requests they joined. Each row links to the forum.
+<!-- people -->
+23 developers opened 314 of the 609 requests. They also sent JUCE 77 pull requests. The team adopted 16 and made its own version of 11. 24 are still open.
+<!-- /people -->
+
+`developers.csv` lists people outside the JUCE team who opened nine or more requests, whose requests drew 50 or more votes, or whose public projects we checked. The publisher of this dataset is left out. Forum names were matched to GitHub accounts from public profiles and from people linking their own code. Where there was no clear match, the pull request columns are empty.
+
+JUCE closes nearly all pull requests without a GitHub merge. Adopted means a team comment says the change went in, or the code was found in JUCE. Those counts may be low.
 
 ## How to read it
 
@@ -70,7 +103,7 @@ Staff replies are counted from forum accounts identified as JUCE staff. Some for
 
 ## Sources and rights
 
-Topic titles belong to their authors. Full posts are left out. Usernames appear only in `developers.csv`. Each row links to the original topic.
+Topic titles belong to their authors. Full posts are left out. Names appear in `developers.csv`, and as makers in the other files. Each row links to the original topic.
 
 ## Licence
 

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>JUCE forum feature requests</title>
-<meta name="description" content="609 feature requests from the JUCE forum, searchable, with the outcome of each thread. Independent dataset, collected 30 December 2026.">
+<meta name="description" content="609 feature requests from the JUCE forum, searchable, with the outcome of each thread and who provides it now. Independent dataset, collected 30 December 2026.">
 <meta property="og:title" content="JUCE forum feature requests">
 <meta property="og:description" content="609 feature requests from the JUCE forum, searchable, with the outcome of each thread.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%231b57b8' d='M1 9h6v6H1zM9 9h6v6H9zM1 1h6v6H1z'/%3E%3C/svg%3E">
@@ -15,32 +15,34 @@
 <header>
   <h1>JUCE forum feature requests</h1>
   <p id="lede">609 topics from the forum's Feature Requests category, collected on 30 December 2026.</p>
-  <p class="links"><a href="juce-feature-requests.csv" download>Download the requests</a> <a href="support.csv" download>Download the matches</a> <a href="developers.csv" download>Download the developers</a> <a href="https://github.com/godofecht/juce-feature-requests">View the repository</a></p>
+  <p class="links"><a href="juce-feature-requests.csv" download>Download the requests</a> <a href="support.csv" download>Download the matches</a> <a href="developers.csv" download>Download the developers</a> <a href="projects.csv" download>Download the projects</a> <a href="https://github.com/godofecht/juce-feature-requests">View the repository</a></p>
 </header>
 
 <section aria-labelledby="who-h">
   <h2 id="who-h">Who provides them now</h2>
-  <p>We searched the source of current JUCE, and of projects by three developers, to see which requests they cover. Each match links to the line of code, except matches in schmoothie, whose source is private.</p>
+  <p>We searched the source of current JUCE, and of public projects by people who build on it, to see which requests they cover. Each match links to the line of code, except matches in schmoothie, whose source is private. Select a name to list what it covers.</p>
   <div class="scroll"><table id="makers">
     <thead><tr><th scope="col">Checked</th><th scope="col">In full</th><th scope="col">In part</th><th scope="col">Total</th></tr></thead>
-    <tbody>
-      <tr data-maker="JUCE today"><th scope="row">JUCE 9.0.7 <small><a href="https://github.com/juce-framework/JUCE">The framework itself</a>, including what it had before the request was posted</small></th><td></td><td></td><td></td></tr>
-      <tr data-maker="kunitoki"><th scope="row">kunitoki <small><a href="https://github.com/kunitoki/yup">YUP</a>, <a href="https://github.com/kunitoki/popsicle">popsicle</a>, <a href="https://github.com/kunitoki/straw">straw</a>, <a href="https://github.com/kunitoki/jottie">jottie</a>, <a href="https://github.com/kunitoki/LuaBridge3">LuaBridge3</a> and <a href="https://github.com/kunitoki/juced">juced</a></small></th><td></td><td></td><td></td></tr>
-      <tr data-maker="godofecht"><th scope="row">godofecht <small>schmoothie, a private JUCE fork, with <a href="https://github.com/godofecht/danzig">danzig</a>, <a href="https://github.com/godofecht/zaza">zaza</a>, <a href="https://github.com/godofecht/JuceWebViewExample">JuceWebViewExample</a> and <a href="https://github.com/godofecht/faust-orbit-ui-juce-native">faust-orbit-ui-juce-native</a></small></th><td></td><td></td><td></td></tr>
-      <tr data-maker="sletz"><th scope="row">sletz <small><a href="https://github.com/grame-cncm/faust">Faust</a> and the <a href="https://github.com/grame-cncm/faustlibraries">Faust libraries</a>, as their lead developer, and <a href="https://github.com/sletz/faust-ceezy">faust-ceezy</a></small></th><td></td><td></td><td></td></tr>
-    </tbody>
+    <tbody></tbody>
   </table></div>
-  <p class="note">One request can appear in several rows. YUP, Faust and danzig are separate frameworks: they cover the request for people who build with them, and JUCE code would need porting. Features that YUP or schmoothie took over from JUCE are left out of these totals. godofecht publishes this page.</p>
+  <p class="note" id="nothing"></p>
+  <p class="note">One request can appear in several rows. YUP, Faust, danzig, eacp and MakeASound are separate frameworks: they cover the request for people who build with them, and JUCE code would need porting. Features taken over from JUCE are left out of these totals. Several totals rest on a company's public JUCE fork, which has more than one contributor. godofecht publishes this page.</p>
 </section>
 
 <section aria-labelledby="push-h">
   <h2 id="push-h">Who is pushing for features</h2>
   <p id="push-lede"></p>
+  <p id="push-prs"></p>
   <div class="scroll"><table id="devs">
-    <thead><tr><th scope="col">Developer</th><th scope="col">Requests</th><th scope="col">Votes</th><th scope="col">Staff replied</th><th scope="col">Available now</th></tr></thead>
+    <thead><tr><th scope="col">Developer</th><th scope="col">Requests opened</th><th scope="col">Votes on them</th><th scope="col">Staff replied</th><th scope="col">Available now</th><th scope="col">Pull requests</th><th scope="col">Taken up</th><th scope="col">Own projects cover</th></tr></thead>
     <tbody></tbody>
   </table></div>
-  <p class="note">Listed: people outside the JUCE team who opened nine or more requests, or whose requests drew 50 or more votes. Available now means current JUCE or a project above covers the request, in full or in part. Names link to the forum.</p>
+  <ul class="note">
+    <li>Listed: people outside the JUCE team who opened nine or more requests, whose requests drew 50 or more votes, or whose public projects we checked. The publisher of this page is left out.</li>
+    <li>Available now means current JUCE or a project above covers the request, in full or in part.</li>
+    <li>Pull requests are those sent to the JUCE repository on GitHub, up to 30 December 2026. Taken up means the team adopted the change or made its own version. JUCE closes nearly all pull requests without a GitHub merge, so the count comes from what the team wrote and from comparing code. It may be low.</li>
+    <li>An empty cell means we did not match the forum name to a GitHub account.</li>
+  </ul>
 </section>
 
 <section aria-labelledby="list-h">
@@ -75,7 +77,9 @@
   <ul>
     <li>AI models wrote the verdicts, scores, outcomes, summaries and matches. Scripts checked that each cited line exists. An AI model reviewed the matches. No person has checked every row.</li>
     <li>Matches come from reading source code. Nothing was built or run, so a feature may exist and still have bugs.</li>
-    <li>"None found" means a search found nothing. YUP, JUCE and schmoothie were searched for every request. The smaller projects were searched only where they seemed likely to apply, so their totals may be low.</li>
+    <li>"None found" means a search found nothing. The projects by kunitoki, godofecht and sletz other than YUP and schmoothie were searched only where they seemed likely to apply, so those may be low. Work that is closed source, or in projects we did not check, is missing.</li>
+    <li>A project can show zero because nobody asked for what it does. Zero is no measure of its quality.</li>
+    <li>Forum names were matched to GitHub accounts from public profiles and from people linking their own code.</li>
     <li>The line between in full and in part is a judgement. Close calls were marked in part.</li>
     <li>schmoothie matches cannot be checked by readers, because its source is private. Much of it has been tested on macOS only. Weigh that row accordingly.</li>
     <li>Telling new work from code inherited from JUCE was partly automatic. Some YUP matches may still have begun in JUCE.</li>
@@ -90,21 +94,9 @@
   <h3>Sources</h3>
   <ul class="sources">
     <li><a href="https://forum.juce.com/c/feature-requests/29">JUCE forum, Feature Requests category</a>, read on 30 December 2026</li>
-    <li><a href="https://github.com/juce-framework/JUCE/tree/2c30378c68f3a28774cb91b27bd2321992767d96">juce-framework/JUCE</a> at 2c30378c68</li>
-    <li><a href="https://github.com/kunitoki/yup/tree/9397caf2e231b005dd5a1fa79bd426a089fd0f03">kunitoki/yup</a> at 9397caf2e2</li>
-    <li><a href="https://github.com/kunitoki/popsicle/tree/4e06cfb3667dfa492234809f046f34540a616070">kunitoki/popsicle</a> at 4e06cfb366</li>
-    <li><a href="https://github.com/kunitoki/straw/tree/6c7d22fe3349379b359094a59a7d2452aceb5278">kunitoki/straw</a> at 6c7d22fe33</li>
-    <li><a href="https://github.com/kunitoki/jottie/tree/63a918025ac33b5d41518efc14674e91f968b297">kunitoki/jottie</a> at 63a918025a</li>
-    <li><a href="https://github.com/kunitoki/LuaBridge3/tree/9825b29a6400fa6bc4b5f02b7628a74a6c01ec90">kunitoki/LuaBridge3</a> at 9825b29a64</li>
-    <li><a href="https://github.com/kunitoki/juced/tree/dc53fe1d7fa49f5f7df399a9fd1e6c58c6300441">kunitoki/juced</a> at dc53fe1d7f</li>
-    <li><a href="https://github.com/godofecht/danzig/tree/21ae9ab87c135e562c58512e17f2c5d80ea94d77">godofecht/danzig</a> at 21ae9ab87c</li>
-    <li><a href="https://github.com/godofecht/zaza/tree/f47253e518f2b8988e8ae5dd15ab48dc2ad1a183">godofecht/zaza</a> at f47253e518</li>
-    <li><a href="https://github.com/godofecht/JuceWebViewExample/tree/d32b6961a009f6be2492ef5607ab695eb269d43a">godofecht/JuceWebViewExample</a> at d32b6961a0</li>
-    <li><a href="https://github.com/godofecht/faust-orbit-ui-juce-native/tree/3b0af330a2bc6ba122d1d35dfa525cfb36100b37">godofecht/faust-orbit-ui-juce-native</a> at 3b0af330a2</li>
-    <li><a href="https://github.com/grame-cncm/faust/tree/4f5cb33d0bd9f81715d533728ab65e819c176ce8">grame-cncm/faust</a> at 4f5cb33d0b</li>
-    <li><a href="https://github.com/grame-cncm/faustlibraries/tree/7cdb1599adacd81539328a157fcd42a1a6fcb6c3">grame-cncm/faustlibraries</a> at 7cdb1599ad</li>
-    <li><a href="https://github.com/sletz/faust-ceezy/tree/a7d434f5b28a355f6a8ce98cf0f9b3864233cea3">sletz/faust-ceezy</a> at a7d434f5b2</li>
-    <li><a href="https://quilio.dev/schmoothie/">schmoothie</a>, private source, at c0f69a661a</li>
+    <li><a href="https://github.com/juce-framework/JUCE/pulls?q=is%3Apr">juce-framework/JUCE pull requests</a>, read on 30 December 2026</li>
+  </ul>
+  <ul class="sources" id="projects">
   </ul>
   <p><a href="https://github.com/godofecht/juce-feature-requests/issues">Open an issue</a> with the topic link to correct a row, or to ask for a row or your name to be removed.</p>
 </section>

@@ -1,4 +1,4 @@
-// Loading and shaping the two CSV files.
+// Loading and shaping the CSV files.
 
 // RFC 4180: quoted fields may hold commas, newlines and doubled quotes.
 export function parseCsv(text) {
@@ -21,8 +21,8 @@ export function parseCsv(text) {
 
 export const NONE = "None found";
 
-// Who the page counts, in display order.
-export const MAKERS = ["JUCE today", "kunitoki", "godofecht", "sletz"];
+// Who the page counts: JUCE first, then by how many requests they cover. Filled by load().
+export const MAKERS = [];
 
 export async function text(url) {
   const r = await fetch(url);
@@ -31,7 +31,7 @@ export async function text(url) {
 }
 
 export async function load() {
-  const [a, b] = await Promise.all([text("juce-feature-requests.csv"), text("support.csv")]);
+  const [a, b, c] = await Promise.all(["juce-feature-requests.csv", "support.csv", "projects.csv"].map(text));
   const rows = parseCsv(a), byLink = new Map();
   for (const r of rows) {
     r.support = [];
@@ -41,6 +41,10 @@ export async function load() {
     byLink.set(r.Link, r);
   }
   for (const s of parseCsv(b)) byLink.get(s.Link).support.push(s);
+  const cover = {}, projects = parseCsv(c);
+  for (const r of rows) for (const m of new Set(r.support.filter(s => s.Origin === "Own work").map(s => s.Maker))) cover[m] = (cover[m] || 0) + 1;
+  const names = [...new Set(projects.map(p => p.Maker))];
+  MAKERS.splice(0, MAKERS.length, names[0], ...names.slice(1).filter(m => cover[m]).sort((x, y) => cover[y] - cover[x]));
   for (const r of rows) {
     // Features a project took over from JUCE are listed but never counted as its own.
     r.counted = r.support.filter(s => s.Origin === "Own work");
@@ -49,5 +53,5 @@ export async function load() {
     r.text = [r.Request, r["What was asked"], r["How the thread went"], r.Why, r.Area,
       ...r.support.flatMap(s => [s.Project, s.Note])].join(" ").toLowerCase();
   }
-  return rows;
+  return { rows, projects };
 }

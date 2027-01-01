@@ -1,0 +1,80 @@
+Maker,About the maker,Project,Repository,Commit,Source,In full,In part,Total
+JUCE today,"The framework itself, including what it had before the request was posted",JUCE,https://github.com/juce-framework/JUCE,2c30378c68f3a28774cb91b27bd2321992767d96,Public,78,51,129
+kunitoki,,YUP,https://github.com/kunitoki/yup,9397caf2e231b005dd5a1fa79bd426a089fd0f03,Public,90,33,123
+kunitoki,,popsicle,https://github.com/kunitoki/popsicle,4e06cfb3667dfa492234809f046f34540a616070,Public,0,0,0
+kunitoki,,straw,https://github.com/kunitoki/straw,6c7d22fe3349379b359094a59a7d2452aceb5278,Public,0,1,1
+kunitoki,,jottie,https://github.com/kunitoki/jottie,63a918025ac33b5d41518efc14674e91f968b297,Public,0,0,0
+kunitoki,,LuaBridge3,https://github.com/kunitoki/LuaBridge3,9825b29a6400fa6bc4b5f02b7628a74a6c01ec90,Public,0,0,0
+kunitoki,,juced,https://github.com/kunitoki/juced,dc53fe1d7fa49f5f7df399a9fd1e6c58c6300441,Public,0,0,0
+godofecht,Publisher of this page,schmoothie (JUCE fork),https://quilio.dev/schmoothie/,c0f69a661a,Private,19,18,37
+godofecht,Publisher of this page,danzig,https://github.com/godofecht/danzig,21ae9ab87c135e562c58512e17f2c5d80ea94d77,Public,0,1,1
+godofecht,Publisher of this page,zaza,https://github.com/godofecht/zaza,f47253e518f2b8988e8ae5dd15ab48dc2ad1a183,Public,0,0,0
+godofecht,Publisher of this page,JuceWebViewExample,https://github.com/godofecht/JuceWebViewExample,d32b6961a009f6be2492ef5607ab695eb269d43a,Public,0,0,0
+godofecht,Publisher of this page,faust-orbit-ui-juce-native,https://github.com/godofecht/faust-orbit-ui-juce-native,3b0af330a2bc6ba122d1d35dfa525cfb36100b37,Public,0,0,0
+sletz,Lead developer of Faust,Faust,https://github.com/grame-cncm/faust,4f5cb33d0bd9f81715d533728ab65e819c176ce8,Public,0,1,1
+sletz,Lead developer of Faust,Faust libraries,https://github.com/grame-cncm/faustlibraries,7cdb1599adacd81539328a157fcd42a1a6fcb6c3,Public,2,2,4
+sletz,Lead developer of Faust,faust-ceezy,https://github.com/sletz/faust-ceezy,a7d434f5b28a355f6a8ce98cf0f9b3864233cea3,Public,0,0,0
+daniel,Foleys Finest Audio,foleys_gui_magic,https://github.com/ffAudio/foleys_gui_magic,d53d998e2bc3fb3ca394f1ee5b0c2f3886a67331,Public,1,11,12
+daniel,Foleys Finest Audio,foleys_video_engine,https://github.com/ffAudio/foleys_video_engine,d91fc093a837250a5297f33b3f455c470fafe3cc,Public,0,3,3
+daniel,Foleys Finest Audio,ffGuiAttachments,https://github.com/ffAudio/ffGuiAttachments,d3b641114a47acc98596781b955bc8c48d8fb5d0,Public,0,1,1
+daniel,Foleys Finest Audio,ffEncryption,https://github.com/ffAudio/ffEncryption,d52f7f13b340e0fd03525779db02c1b6bc1e93c7,Public,0,1,1
+daniel,Foleys Finest Audio,ff_buffers,https://github.com/ffAudio/ff_buffers,3d64406488284c217fb8f24501bf7bd04ceb96e7,Public,0,0,0
+daniel,Foleys Finest Audio,ff_meters,https://github.com/ffAudio/ff_meters,ef3ada00c358b55c324abd1810eddb3ce639c2f6,Public,0,0,0
+daniel,Foleys Finest Audio,ffLayouts,https://github.com/ffAudio/ffLayouts,7130bcb20968f851936e81d0523a885bd7c640de,Public,0,0,0
+daniel,Foleys Finest Audio,foleys_image_processing,https://github.com/ffAudio/foleys_image_processing,b2ebf6eb984a4c96021527bab5bf60fc6194ad18,Public,0,0,0
+daniel,Foleys Finest Audio,foleys_musicology,https://github.com/ffAudio/foleys_musicology,246c88311729038b90efa7d0c0bd83a2ba847457,Public,0,0,0
+daniel,Foleys Finest Audio,clap-ext-audio-objects,https://github.com/ffAudio/clap-ext-audio-objects,e2426206ebb80c064e0dd836363a91e2f3630d76,Public,0,0,0
+MarcelH,Sound Development,sound_meter,https://github.com/SoundDevelopment/sound_meter,a614425d9ae3f6bcb9c94dc335e2f73ccfad211b,Public,0,0,0
+MarcelH,Sound Development,bbcode-editor,https://github.com/SoundDevelopment/bbcode-editor,cf2225b3375da5ece14c8bd677febfab5f58391e,Public,0,0,0
+MarcelH,Sound Development,3D_knob_lnf,https://github.com/SoundDevelopment/3D_knob_lnf,165b281a482d7f098fc6f459c3414efffd0b9d82,Public,0,0,0
+Lobith Audio,daniel and MarcelH together,JUCE_SoundTouch,https://github.com/lobith/JUCE_SoundTouch,efdd8f162234b6e2f0d314bff8648b819f129531,Public,0,1,1
+Lobith Audio,daniel and MarcelH together,license_client,https://github.com/lobith/license_client,d654b150980430e8dc7647f75d76772f992157b8,Public,0,0,0
+RolandMR,SocaLabs and reFX,Gin,https://github.com/FigBug/Gin,27ef50a634eacab86270088c6cafd8259ea0d53c,Public,8,20,28
+RolandMR,SocaLabs and reFX,reFX JUCE fork,https://github.com/reFX/JUCE,58bacd2cc03d4534a482445cc0d8ad5b8e5bb9be,Public,10,3,13
+RolandMR,SocaLabs and reFX,ColourSelector,https://github.com/reFX/ColourSelector,51a6710f25bd8f2e3f5d827f1cce488594539640,Public,0,0,0
+jrlanglois,SquarePine,squarepine_core,https://github.com/SquarePine/squarepine_core,14bf564bfcbe5294f6835999f3bffdd660ed838d,Public,3,11,14
+jrlanglois,SquarePine,squarepine_images,https://github.com/SquarePine/squarepine_images,ec72776e2398fa99242b36ec72e057c5fbc8b94e,Public,0,2,2
+jrlanglois,SquarePine,squarepine_javascript,https://github.com/SquarePine/squarepine_javascript,cd64b333f244e4c2910582960c33f31a595d7e36,Public,1,0,1
+jrlanglois,SquarePine,squarepine_wavpack,https://github.com/SquarePine/squarepine_wavpack,968a5cfa535864f7702d71c65c02d91b35f78b98,Public,0,0,0
+jrlanglois,SquarePine,WebAPI,https://github.com/jrlanglois/WebAPI,c9d3cf48137523d8f8c4d48943f581b82f416c0a,Public,0,0,0
+eyalamir,,eacp,https://github.com/eyalamirmusic/eacp,4708adb6aea9a8a75d0849c379e0b771804ecc95,Public,12,11,23
+eyalamir,,MakeASound,https://github.com/eyalamirmusic/MakeASound,04b9b7d4fcb91f7204e05e28fbd032564222b4e2,Public,10,7,17
+eyalamir,,juce-eacp,https://github.com/eyalamirmusic/juce-eacp,8d33731bc449d19bcd490f42689d0b621c77f9f9,Public,0,2,2
+eyalamir,,JUCECmakeRepoPrototype,https://github.com/eyalamirmusic/JUCECmakeRepoPrototype,91f206c92fd08e50834df79903c7d4c1f24e88cd,Public,2,0,2
+eyalamir,,ScopedMemoryAllocations,https://github.com/eyalamirmusic/ScopedMemoryAllocations,2dafae276fd6d1b5e2cdca5fd57cade1f64a03ae,Public,0,1,1
+ImJimmi,,JIVE,https://github.com/ImJimmi/JIVE,87874dd2faf29980e418106df18cdde2c1a0aabf,Public,5,7,12
+ImJimmi,,JUMP,https://github.com/ImJimmi/JUMP,d118a3d28a2a6ea62635aa6d923bfcc7ba3c330b,Public,1,7,8
+ImJimmi,,create-juce-app,https://github.com/ImJimmi/create-juce-app,24542e78a93409b54f06281dfbc728f66ec9850a,Public,0,4,4
+ImJimmi,,JuceTidy,https://github.com/ImJimmi/JuceTidy,f29c7a575d22264adeba3677e8af4bbf9d2cddc1,Public,0,3,3
+ImJimmi,,ImJimmi JUCE fork,https://github.com/ImJimmi/JUCE,555088d26a2657a4418359b7977ffc795c2a6f2a,Public,0,0,0
+sudara,Melatonin modules and Pamplejuce,melatonin_blur,https://github.com/sudara/melatonin_blur,4147dbac5a2d623f611f90eb44956f6e51d4c995,Public,0,1,1
+sudara,Melatonin modules and Pamplejuce,melatonin_inspector,https://github.com/sudara/melatonin_inspector,e0754b26c8b4bf3347960225f6a8634f17479834,Public,0,0,0
+sudara,Melatonin modules and Pamplejuce,melatonin_perfetto,https://github.com/sudara/melatonin_perfetto,c8a2bd4dd18456029ecd45e40a655010b8bec933,Public,0,1,1
+sudara,Melatonin modules and Pamplejuce,melatonin_hsluv,https://github.com/sudara/melatonin_hsluv,9cfa1919ee52f965bbbdb3a9b41de6e77f9fbb78,Public,1,0,1
+sudara,Melatonin modules and Pamplejuce,melatonin_parameters,https://github.com/sudara/melatonin_parameters,1f6c8a46715ce983e8c8c66933930e0c5ad8e86c,Public,0,1,1
+sudara,Melatonin modules and Pamplejuce,cmake-includes,https://github.com/sudara/cmake-includes,01264638f64f3af8d19a98b6abe0c448da6069c0,Public,0,4,4
+sudara,Melatonin modules and Pamplejuce,pamplejuce,https://github.com/sudara/pamplejuce,f8fda9143ca208b7036fe6f9eddc37137eae8c96,Public,0,0,0
+sudara,Melatonin modules and Pamplejuce,melatonin_test_helpers,https://github.com/sudara/melatonin_test_helpers,790f57bb766b3575ff40a98fb19c679a155578b5,Public,0,0,0
+sudara,Melatonin modules and Pamplejuce,melatonin_audio_sparklines,https://github.com/sudara/melatonin_audio_sparklines,379b719e3ef6b43f3e8f4d078cdf718962a4c8da,Public,0,0,0
+yairadix,Sound Radix,Sound Radix JUCE fork,https://github.com/soundradix/JUCE,62c6a51551145753c7e5c871671ff673766c6304,Public,3,2,5
+yairadix,Sound Radix,juce-webgpu,https://github.com/yairchu/juce-webgpu,5d928b5d808eae27b5b1f05d9af44312aed967c0,Public,0,1,1
+PluginPenguin,,Resvg4JUCE,https://github.com/JanosGit/Resvg4JUCE,1c92466917f189782797eb93368269c048f016dc,Public,0,3,3
+PluginPenguin,,PluginBase,https://github.com/JanosGit/PluginBase,bb49840285d854edad1063b604a519a75a0d460b,Public,0,2,2
+PluginPenguin,,OpenGLRealtimeVisualization4JUCE,https://github.com/JanosGit/OpenGLRealtimeVisualization4JUCE,7e0bab523eb085e5230cf3793600c09bb7911891,Public,0,2,2
+PluginPenguin,,RealtimeSafetyCheckHelpers,https://github.com/JanosGit/RealtimeSafetyCheckHelpers,6f0a3d801a6b1d94b9252ba636c0f78bee27d6d9,Public,0,1,1
+benvining,,linfra,https://github.com/benthevining/linfra,f178dc8eb76ae912ae19cd52b996ef7288dbebe3,Public,0,0,0
+Mrugalla,,GIFLoad,https://github.com/Mrugalla/GIFLoad,f7dc147a1af1e3000df1b8225c4e3e9d6c9a5cb6,Public,0,1,1
+Mrugalla,,JIF,https://github.com/Mrugalla/JIF,d82e0283684b494630b2fee2c3d976f491a68f3e,Public,0,1,1
+matkatmusic,,MatkatUtilities,https://github.com/matkatmusic/MatkatUtilities,1ff6c747456532c22a6f6fe747dbe87b94c5b67b,Public,0,1,1
+chkn,,ckjucetools,https://github.com/jchkn/ckjucetools,1d25e6785d00ec92e4ae04aa752277b60d239112,Public,0,1,1
+parawave,Parawave Audio,vulkan-cpp-library,https://github.com/parawave/vulkan-cpp-library,59a24b43a494c8b99251d4daea650e0f57912eca,Public,0,1,1
+ttg,,JUX,https://github.com/talaviram/JUX,c322867ce787b6d850f870191dab7cb94c2b0757,Public,0,1,1
+bgporter,,friz (animator),https://github.com/bgporter/animator,1f620f9a8c7d747cab3097065073b4d4af4fde07,Public,0,6,6
+bgporter,,cello,https://github.com/bgporter/cello,6082637a61a3adc1d011bd99498cea6f61eece9b,Public,0,2,2
+free-audio,The CLAP project,clap-juce-extensions,https://github.com/free-audio/clap-juce-extensions,b37119e4ddf7da3cc386370ae51831c6b37c0333,Public,0,2,2
+Chowdhury DSP,,chowdsp_utils,https://github.com/Chowdhury-DSP/chowdsp_utils,e97b826ef3de0b0fd92b15cb2e286076f678d8b9,Public,5,11,16
+Tracktion,,tracktion_engine,https://github.com/Tracktion/tracktion_engine,f222a3b23ccf4d3ffd4abe1c5eea9ae5e75b76d2,Public,4,4,8
+Tracktion,,choc,https://github.com/Tracktion/choc,80dac825ed75fc0d44dfe5cf79439f7b5344cbb4,Public,6,8,14
+Tracktion,,pluginval,https://github.com/Tracktion/pluginval,0b11c6697c776354fcd1fddf356d9e75056276dd,Public,0,1,1
+Tracktion,,rtcheck,https://github.com/Tracktion/rtcheck,1439c05af2f92a7e0dd218a337d132e39f4f155a,Public,0,1,1
+McMartin,,FRUT,https://github.com/McMartin/FRUT,0b31a99ca9028649456ca9395edd3aa58f241b40,Public,0,3,3
